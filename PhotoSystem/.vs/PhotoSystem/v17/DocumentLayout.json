@@ -1,0 +1,89 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\PhotoSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DC9C386E-516A-4AD7-AF4D-6FB5DF9F77D3}|PhotoSystem\\PhotoSystem.csproj|e:\\photosystem\\photosystem\\views\\photosystem\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC9C386E-516A-4AD7-AF4D-6FB5DF9F77D3}|PhotoSystem\\PhotoSystem.csproj|solutionrelative:photosystem\\views\\photosystem\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC9C386E-516A-4AD7-AF4D-6FB5DF9F77D3}|PhotoSystem\\PhotoSystem.csproj|e:\\photosystem\\photosystem\\views\\photosystem\\categories.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC9C386E-516A-4AD7-AF4D-6FB5DF9F77D3}|PhotoSystem\\PhotoSystem.csproj|solutionrelative:photosystem\\views\\photosystem\\categories.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC9C386E-516A-4AD7-AF4D-6FB5DF9F77D3}|PhotoSystem\\PhotoSystem.csproj|e:\\photosystem\\photosystem\\controllers\\photosystemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC9C386E-516A-4AD7-AF4D-6FB5DF9F77D3}|PhotoSystem\\PhotoSystem.csproj|solutionrelative:photosystem\\controllers\\photosystemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC9C386E-516A-4AD7-AF4D-6FB5DF9F77D3}|PhotoSystem\\PhotoSystem.csproj|e:\\photosystem\\photosystem\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC9C386E-516A-4AD7-AF4D-6FB5DF9F77D3}|PhotoSystem\\PhotoSystem.csproj|solutionrelative:photosystem\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Categories.cshtml",
+              "DocumentMoniker": "E:\\PhotoSystem\\PhotoSystem\\Views\\PhotoSystem\\Categories.cshtml",
+              "RelativeDocumentMoniker": "PhotoSystem\\Views\\PhotoSystem\\Categories.cshtml",
+              "ToolTip": "E:\\PhotoSystem\\PhotoSystem\\Views\\PhotoSystem\\Categories.cshtml",
+              "RelativeToolTip": "PhotoSystem\\Views\\PhotoSystem\\Categories.cshtml",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAAAHAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-04T20:05:00.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Users.cshtml",
+              "DocumentMoniker": "E:\\PhotoSystem\\PhotoSystem\\Views\\PhotoSystem\\Users.cshtml",
+              "RelativeDocumentMoniker": "PhotoSystem\\Views\\PhotoSystem\\Users.cshtml",
+              "ToolTip": "E:\\PhotoSystem\\PhotoSystem\\Views\\PhotoSystem\\Users.cshtml",
+              "RelativeToolTip": "PhotoSystem\\Views\\PhotoSystem\\Users.cshtml",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAAAHQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-04T19:29:34.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "E:\\PhotoSystem\\PhotoSystem\\Models\\User.cs",
+              "RelativeDocumentMoniker": "PhotoSystem\\Models\\User.cs",
+              "ToolTip": "E:\\PhotoSystem\\PhotoSystem\\Models\\User.cs",
+              "RelativeToolTip": "PhotoSystem\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T13:36:16.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PhotoSystemController.cs",
+              "DocumentMoniker": "E:\\PhotoSystem\\PhotoSystem\\Controllers\\PhotoSystemController.cs",
+              "RelativeDocumentMoniker": "PhotoSystem\\Controllers\\PhotoSystemController.cs",
+              "ToolTip": "E:\\PhotoSystem\\PhotoSystem\\Controllers\\PhotoSystemController.cs",
+              "RelativeToolTip": "PhotoSystem\\Controllers\\PhotoSystemController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAACcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T11:48:11.747Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
